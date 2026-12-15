@@ -1,0 +1,18 @@
+MINHAS TAREFAS DE CASA — COMO COLOCAR NA TELA INICIAL
+
+Este é um aplicativo web instalável (PWA). Para instalar e receber o ícone na tela inicial, os arquivos precisam estar publicados em um endereço HTTPS.
+
+PASSOS SIMPLES:
+1. Extraia todos os arquivos deste ZIP.
+2. Publique a pasta em um serviço de hospedagem estática com HTTPS (por exemplo, GitHub Pages ou Netlify).
+3. Abra o endereço publicado no Chrome do Android.
+4. Toque no menu ⋮ do Chrome.
+5. Escolha "Instalar app" ou "Adicionar à tela inicial".
+6. Confirme. O ícone "Tarefas Casa" aparecerá na tela inicial.
+
+O aplicativo salva as marcações automaticamente no aparelho e pode abrir sem internet depois da primeira visita bem-sucedida, desde que os arquivos tenham sido carregados e armazenados em cache.
+
+IMPORTANTE:
+- Não basta abrir o arquivo index.html diretamente para instalar como aplicativo; é necessário hospedá-lo em HTTPS.
+- O progresso fica salvo no navegador/aparelho onde as tarefas forem marcadas. Não sincroniza automaticamente entre celulares.
+- Para desmarcar tudo, use o botão no final do aplicativo.

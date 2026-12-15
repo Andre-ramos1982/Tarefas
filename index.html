@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b45">
+  <meta name="description" content="Organize e acompanhe as tarefas de casa.">
+  <title>Minhas Tarefas de Casa</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icon.svg" alt="" class="app-icon">
+      <div><h1>Minhas Tarefas</h1><p>Organização da casa e reforma</p></div>
+    </div>
+    <div class="progress-card">
+      <div class="progress-line"><strong>Progresso geral</strong><strong id="percent">0%</strong></div>
+      <div class="track"><div id="bar"></div></div>
+      <small id="summary">0 de 26 tarefas concluídas</small>
+    </div>
+  </header>
+  <main id="sections"></main>
+  <footer>
+    <p>Seu progresso fica salvo automaticamente neste aparelho.</p>
+    <button id="reset" class="reset">Desmarcar todas as tarefas</button>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
