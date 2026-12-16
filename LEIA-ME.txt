@@ -1,18 +1,19 @@
-MINHAS TAREFAS DE CASA — COMO COLOCAR NA TELA INICIAL
+MINHAS TAREFAS DE CASA — ATUALIZAÇÃO
 
-Este é um aplicativo web instalável (PWA). Para instalar e receber o ícone na tela inicial, os arquivos precisam estar publicados em um endereço HTTPS.
+Esta versão acrescenta a opção de cadastrar tarefas personalizadas, escolher a categoria e excluir somente as tarefas que foram adicionadas pelo usuário.
 
-PASSOS SIMPLES:
+COMO ATUALIZAR PELO GITHUB:
 1. Extraia todos os arquivos deste ZIP.
-2. Publique a pasta em um serviço de hospedagem estática com HTTPS (por exemplo, GitHub Pages ou Netlify).
-3. Abra o endereço publicado no Chrome do Android.
-4. Toque no menu ⋮ do Chrome.
-5. Escolha "Instalar app" ou "Adicionar à tela inicial".
-6. Confirme. O ícone "Tarefas Casa" aparecerá na tela inicial.
+2. Abra seu repositório do GitHub.
+3. Para cada arquivo com o mesmo nome (index.html, style.css, app.js, sw.js, manifest.webmanifest e icon.svg), abra o arquivo antigo, toque no lápis Edit, substitua todo o conteúdo pelo arquivo novo e faça Commit changes.
+4. Também é possível usar Add file > Upload files e enviar os arquivos novos de uma vez, confirmando o commit. Envie os arquivos para a raiz do repositório, não para uma pasta extra.
+5. Aguarde o GitHub Pages publicar a atualização.
+6. Abra o endereço do aplicativo no Chrome, atualize a página e depois abra o ícone instalado novamente.
 
-O aplicativo salva as marcações automaticamente no aparelho e pode abrir sem internet depois da primeira visita bem-sucedida, desde que os arquivos tenham sido carregados e armazenados em cache.
-
-IMPORTANTE:
-- Não basta abrir o arquivo index.html diretamente para instalar como aplicativo; é necessário hospedá-lo em HTTPS.
-- O progresso fica salvo no navegador/aparelho onde as tarefas forem marcadas. Não sincroniza automaticamente entre celulares.
-- Para desmarcar tudo, use o botão no final do aplicativo.
+IMPORTANTE SOBRE OS DADOS:
+- O progresso das tarefas antigas continua usando a mesma chave de armazenamento da versão anterior.
+- As novas tarefas ficam salvas no armazenamento local deste aparelho.
+- As tarefas e marcações não sincronizam automaticamente entre celulares.
+- Não limpe os dados/armazenamento do site no navegador, pois isso pode apagar as tarefas e marcações salvas.
+- O botão “Desmarcar todas as tarefas” limpa somente as marcações, não exclui suas tarefas personalizadas.
+- Faça a atualização de todos os arquivos juntos para evitar misturar versões.

@@ -19,13 +19,35 @@
     <div class="progress-card">
       <div class="progress-line"><strong>Progresso geral</strong><strong id="percent">0%</strong></div>
       <div class="track"><div id="bar"></div></div>
-      <small id="summary">0 de 26 tarefas concluídas</small>
+      <small id="summary">0 tarefas concluídas</small>
     </div>
   </header>
-  <main id="sections"></main>
+
+  <main>
+    <section class="add-card">
+      <h2>Adicionar nova tarefa</h2>
+      <form id="add-form">
+        <label for="task-name">Nome da tarefa</label>
+        <input id="task-name" type="text" maxlength="100" placeholder="Ex.: Limpar as janelas" required>
+        <label for="task-category">Categoria</label>
+        <select id="task-category">
+          <option value="1. Organização e limpeza interna">Organização e limpeza interna</option>
+          <option value="2. Limpeza externa">Limpeza externa</option>
+          <option value="3. Portão e pintura">Portão e pintura</option>
+          <option value="4. Após a reforma da garagem">Após a reforma da garagem</option>
+          <option value="5. Outras tarefas">Outras tarefas</option>
+        </select>
+        <button class="add-button" type="submit">＋ Adicionar tarefa</button>
+      </form>
+      <p class="hint">As novas tarefas ficam salvas automaticamente neste aparelho.</p>
+    </section>
+
+    <div id="sections"></div>
+  </main>
+
   <footer>
     <p>Seu progresso fica salvo automaticamente neste aparelho.</p>
-    <button id="reset" class="reset">Desmarcar todas as tarefas</button>
+    <button id="reset" class="reset" type="button">Desmarcar todas as tarefas</button>
   </footer>
   <script src="app.js"></script>
 </body>
